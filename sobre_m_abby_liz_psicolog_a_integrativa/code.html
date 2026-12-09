@@ -1,0 +1,633 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-tertiary-container": "#fffbff",
+          "on-error": "#ffffff",
+          "on-tertiary-fixed": "#271900",
+          "on-secondary-container": "#586755",
+          "tertiary-fixed": "#ffdea9",
+          "primary-fixed": "#ffdbd1",
+          "error-container": "#ffdad6",
+          "secondary-container": "#d4e4ce",
+          "surface-bright": "#fff8f5",
+          "on-tertiary-fixed-variant": "#5d420b",
+          "tertiary-container": "#8f6f35",
+          "surface-container-lowest": "#ffffff",
+          "secondary-fixed-dim": "#bbcbb6",
+          "secondary-fixed": "#d7e7d1",
+          "inverse-primary": "#ffb5a1",
+          "on-primary-fixed": "#3a0b01",
+          "tertiary": "#74571f",
+          "surface-container-high": "#f1e6e0",
+          "surface-container": "#f7ece6",
+          "surface-dim": "#e3d8d2",
+          "error": "#ba1a1a",
+          "surface-tint": "#8f4c39",
+          "surface": "#fff8f5",
+          "on-tertiary": "#ffffff",
+          "inverse-surface": "#352f2b",
+          "inverse-on-surface": "#faefe8",
+          "tertiary-fixed-dim": "#e8c17e",
+          "primary-container": "#aa614d",
+          "primary-fixed-dim": "#ffb5a1",
+          "outline-variant": "#d9c1bc",
+          "surface-container-low": "#fdf1eb",
+          "on-secondary-fixed-variant": "#3c4b3a",
+          "surface-variant": "#ebe0da",
+          "background": "#fff8f5",
+          "on-secondary": "#ffffff",
+          "on-surface": "#1f1b17",
+          "surface-container-highest": "#ebe0da",
+          "on-surface-variant": "#53433f",
+          "on-primary-fixed-variant": "#723524",
+          "primary": "#8c4937",
+          "secondary": "#536251",
+          "on-error-container": "#93000a",
+          "on-background": "#1f1b17",
+          "on-primary-container": "#fffbff",
+          "on-secondary-fixed": "#111f11",
+          "on-primary": "#ffffff",
+          "outline": "#86736e"
+        },
+        "borderRadius": {
+          "DEFAULT": "1rem",
+          "lg": "2rem",
+          "xl": "3rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "gutter-mobile": "1rem",
+          "space-xs": "0.5rem",
+          "space-lg": "2rem",
+          "gutter": "1.5rem",
+          "margin": "3rem",
+          "space-md": "1.25rem",
+          "space-xl": "3.5rem",
+          "margin-mobile": "1.25rem",
+          "space-sm": "0.75rem"
+        },
+        "fontFamily": {
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg-mobile": [
+            "Playfair Display"
+          ],
+          "headline-xl": [
+            "Playfair Display"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ],
+          "label-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-md": [
+            "Playfair Display"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg": [
+            "Playfair Display"
+          ],
+          "label-md": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-xl-mobile": [
+            "Playfair Display"
+          ],
+          "headline-sm": [
+            "Playfair Display"
+          ],
+          "label-sm": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "body-sm": [
+            "14px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg-mobile": [
+            "26px",
+            {
+              "lineHeight": "34px",
+              "letterSpacing": "0",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-xl": [
+            "48px",
+            {
+              "lineHeight": "58px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-lg": [
+            "15px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "30px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "36px",
+            {
+              "lineHeight": "46px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "label-md": [
+            "13px",
+            {
+              "lineHeight": "18px",
+              "letterSpacing": "0.03em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-xl-mobile": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-sm": [
+            "22px",
+            {
+              "lineHeight": "30px",
+              "fontWeight": "500"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(62,56,52,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-space-md"><a class="flex items-center gap-space-xs group" data-path="inicio" href="#"><div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container transition-transform duration-300 group-hover:scale-105"><span class="material-symbols-outlined text-[20px]">spa</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">Abby Liz cod.10521</span><span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase mt-1">Psicología Integrativa</span></div></a><nav class="hidden md:flex items-center gap-space-xs bg-surface-container-low/70 px-space-xs py-1.5 rounded-full shadow-[0_1px_4px_rgba(62,56,52,0.03)]" data-active-classes="bg-surface-container-high text-on-surface font-label-md"><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="inicio" href="#">Inicio</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="servicios" href="#">Servicios</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="sobre-mi" href="#">Sobre mí</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="blog" href="#">Blog</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="contacto" href="#">Contacto</a></nav><div class="flex items-center gap-space-sm"><a class="inline-flex items-center justify-center px-space-md py-2.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-[0_4px_16px_rgba(140,73,55,0.2)] hover:bg-primary-container transition-colors duration-200" data-path="reserva" href="#">Reserva tu cita</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Atmospheric Warm Ambient Mesh / Grounding Header -->
+<section class="relative w-full overflow-hidden bg-surface-container-low px-6 lg:px-12 py-space-xl">
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-secondary-container/40 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-20 -left-20 w-80 h-80 rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-space-xl relative z-10">
+<!-- Portrait Card with Tactile Rounded Frame -->
+<div class="w-full lg:w-5/12 flex justify-center">
+<div class="relative w-full max-w-sm">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-xl bg-surface-container-high relative">
+<img class="w-full h-full object-cover" data-alt="Intimate editorial portrait of Abby Liz, a compassionate psychologist in her early 30s with soft natural lighting, sitting in a cozy warm terracotta and sage room with unbleached linen and soft clay pots, gentle smile, earthy aesthetic, mindful sanctuary." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOBX6DVmjrazYtGwVUYqu0UM6rxC4St6u76oJXgGTTIsokegKXuJcH7Y3gm30wIhbN9at3kt72nmKJ89tDyVkl716uhIeLxmT_zzTbbiMte1KuV6l923x87lwNifuoXkeNjSgXG2fxYZxsSTkZV6HBe_LPxIjf-o48wsmLctwIPbD52H4xdYtQk1O8TNiwHRhO-CYW1h8Bpy3gG-_-qlCXmpbUcGmm9SRedErFlDvOwgBVq3k5-Vo8">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/40 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md px-space-sm py-space-xs rounded-lg flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Cod.10521</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Terapia Online Global</span>
+</div>
+</div>
+<!-- Decorative pebble element -->
+<div class="absolute -bottom-5 -right-5 bg-tertiary-fixed text-on-tertiary-fixed px-space-md py-space-xs rounded-full shadow-md font-label-md text-label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Espacio Neuroafirmativo</span>
+</div>
+</div>
+</div>
+<!-- Hero Introduction Copy -->
+<div class="w-full lg:w-7/12 flex flex-col items-start gap-space-md">
+<div class="inline-flex items-center gap-2 px-space-sm py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">psychology_alt</span>
+<span>Psicología Humana &amp; Relacional</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">
+          Hola, soy Abby Liz.
+        </h1>
+<p class="font-headline-sm text-headline-sm text-primary font-normal leading-relaxed">
+          Psicóloga integrativa, mujer migrante y mente neurodivergente. Acompañando desde la horizontalidad y la empatía vivida.
+        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+          No creo en los escritorios que separan a quien supuestamente «sabe» de quien supuestamente «está roto». Mi labor nace del encuentro auténtico entre dos seres humanos que co-crean un refugio libre de exigencias normativas.
+        </p>
+<div class="flex flex-wrap items-center gap-space-sm pt-2">
+<button class="inline-flex items-center justify-center gap-2 px-space-lg py-3 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-primary-container transition-all" onclick="openBookingModal()" fdprocessedid="fi1ot">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span>Conocernos en sesión</span>
+</button>
+<a class="inline-flex items-center justify-center gap-2 px-space-md py-3 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-all" href="#historia">
+<span>Conoce mi trayectoria</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Narrative Section: Mi Historia y Vocación -->
+<section class="w-full max-w-6xl mx-auto px-6 lg:px-12 py-space-xl" id="historia">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Sticky Overline Column -->
+<div class="lg:col-span-4 flex flex-col gap-space-xs lg:sticky lg:top-28">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Capítulo Personal</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Mi Historia y Vocación</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Las vivencias que moldearon mi mirada terapéutica no están solo en los manuales diagnósticos; residen en el cuerpo, el duelo migratorio y el desaprender la autoexigencia.
+        </p>
+<div class="p-space-md rounded-lg bg-surface-container mt-space-sm flex flex-col gap-2">
+<span class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+            La brújula de mi consulta
+          </span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            «Validar lo que el mundo te pidió apagar: tu sensibilidad, tu origen y tus ritmos naturales.»
+          </p>
+</div>
+</div>
+<!-- Long-form Storytelling -->
+<div class="lg:col-span-8 flex flex-col gap-space-md bg-surface-container-lowest p-space-lg lg:p-space-xl rounded-xl shadow-sm">
+<div class="flex items-center gap-3 text-tertiary">
+<span class="material-symbols-outlined text-[28px]">flight_takeoff</span>
+<span class="font-label-lg text-label-lg font-semibold uppercase tracking-wider">El duelo y renacimiento diaspórico</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          Migrar significó reconstruir mi sentido de pertenencia desde cero. Cruzar continentes te despoja de certezas cotidianas: el acento, las redes de soporte y el olor a hogar. Experimenté en primera persona cómo las estructuras tradicionales de salud mental a menudo patologizan el dolor adaptativo, etiquetando el choque cultural o el duelo migratorio como simples «trastornos de ansiedad».
+        </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Comprendí entonces que la psicología no puede ser neutral ni eurocentrada: debe entender las raíces, la discriminación sutil y el esfuerzo titánico de navegar múltiples identidades culturales simultáneamente.
+        </p>
+<div class="w-full my-space-xs rounded-lg overflow-hidden h-64 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Sensory and calming reading nook with warm terracotta linen cushions, dried botanical leaves in a ceramic vase, an open notebook with handwritten reflections, and diffuse morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANO5XpHoyjlqotC8HvfMRkSMdwf-qjBoLEnfY8LG0brOL6s_qPj0lg4-4BXqlDrVAd5N-TZrrmyDl1Ojg24o-LuRH5u9pXGeR1b8JNTzbLM_IMD9DAr6lNjEvnVviarNYOV4SqxXBwXyUveOwcx5jBwC712DsqoSsGau-5JgV9yEI0IJsm-kvwYITLSLNlFiQh__Us6utZSW-LDaytEK7nAxBCM1rO5oALqXOIePc">
+</div>
+<div class="flex items-center gap-3 text-secondary pt-2">
+<span class="material-symbols-outlined text-[28px]">all_inclusive</span>
+<span class="font-label-lg text-label-lg font-semibold uppercase tracking-wider">El encuentro con mi propia mente</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          Durante años intenté encajar en moldes académicos y clínicos rígidos que exigían un rendimiento lineal continuo. No fue hasta mi propia adultez que comprendí mi funcionamiento neurodivergente. Aquella revelación no fue una condena ni un déficit: fue el mayor acto de ternura y autocompasión que he experimentado.
+        </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Descubrir cómo procesa mi sistema nervioso me liberó del «camuflaje social» (masking) y transformó radicalmente mi manera de estar en el sillón de terapeuta. Dejé atrás el distanciamiento frío de la bata blanca para abrir un espacio donde las adaptaciones sensoriales, los tiempos de silencio y la estimulación reguladora son bienvenidos sin juicio alguno.
+        </p>
+</div>
+</div>
+</section>
+<!-- Formación y Credenciales (Elegant Bento Grid) -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-6xl mx-auto px-6 lg:px-12 flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Rigor Científico &amp; Humano</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Formación y Credenciales</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Un soporte teórico riguroso, constantemente actualizado y comprometido con la ética despatologizante.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Credential 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md transition-all hover:-translate-y-1">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[24px]">school</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold">Base Sanitaria</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Psicología General Sanitaria</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Licenciatura y Máster Oficial Habilitante. Colegiada oficial avalada para la evaluación e intervención psicoterapéutica.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Univ. Yankambu, Venezuela</span>
+</div>
+<!-- Credential 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md transition-all hover:-translate-y-1">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[24px]">self_improvement</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Marco Relacional</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Máster Humanista e Integrativo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Especialización en Terapia Gestalt, Enfoque Centrado en la Persona y focalización somática experiencial.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Instituto Humanista • 600h</span>
+</div>
+<!-- Credential 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md transition-all hover:-translate-y-1">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[24px]">neurology</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider font-semibold">Neurodivergencia</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Trauma y Neuroafirmación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Posgrado en evaluación no sesgada de Autismo y TDAH en mujeres adultas y abordaje somático de trauma complejo (CPTSD).
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Asoc. Internacional Neuroafirmación</span>
+</div>
+<!-- Credential 4 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md transition-all hover:-translate-y-1">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[24px]">diversity_1</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider font-semibold">Perspectiva Crítica</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Acreditación Afirmativa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Competencias en diversidad de género, colectivos LGBTIQA+, acompañamiento diaspórico y enfoque antirracista.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Certificación Internacional</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Mi Espacio Terapéutico y Valores Fundamentales -->
+<section class="w-full max-w-6xl mx-auto px-6 lg:px-12 py-space-xl">
+<div class="flex flex-col gap-space-lg">
+<div class="text-center max-w-2xl mx-auto flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Nuestra Filosofía</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Valores que Sostienen Cada Sesión</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Construir una alianza terapéutica real requiere principios explícitos y un pacto mutuo de cuidado y respeto.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg mt-space-sm">
+<!-- Value 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-sm relative overflow-hidden">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">balance</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Horizontalidad Radical</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            No me sitúo como la experta suprema sobre tu vida. Eres tú quien mejor conoce tu biografía. Yo aporto un mapa técnico y una presencia incondicional; tú decides qué caminos transitar y a qué ritmo adentrarte.
+          </p>
+<ul class="flex flex-col gap-2 pt-space-xs font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">check</span>
+<span>Sin etiquetas estigmatizantes</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">check</span>
+<span>Diálogo honesto y transparente</span>
+</li>
+</ul>
+</div>
+<!-- Value 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-sm relative overflow-hidden">
+<div class="w-12 h-12 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Seguridad Sensorial &amp; Neuroafirmación</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Las sesiones respetan tus necesidades de regulación: cámara apagada si hay sobrecarga visual, uso de fidgets, pausas de silencio o hablar mientras caminas si facilita tu procesamiento atencional.
+          </p>
+<ul class="flex flex-col gap-2 pt-space-xs font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">check</span>
+<span>Ritmos sin sobreestimulación</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">check</span>
+<span>Acomodación de masking y fatiga</span>
+</li>
+</ul>
+</div>
+<!-- Value 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-sm relative overflow-hidden">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">public</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Perspectiva Intercultural &amp; Antirracista</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Entendemos que el malestar psíquico muchas veces es fruto de la violencia estructural, la discriminación y la soledad de la diáspora. Tu cultura, lenguaje afectivo y raíces son honradas profundamente.
+          </p>
+<ul class="flex flex-col gap-2 pt-space-xs font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">check</span>
+<span>Mirada interseccional viva</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">check</span>
+<span>Comprensión del duelo migratorio</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Sanctuary Mosaic (Studio, Reading, Work Atmosphere) -->
+<section class="w-full bg-surface-container-low py-space-xl overflow-hidden">
+<div class="max-w-6xl mx-auto px-6 lg:px-12 flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row justify-between items-baseline gap-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Atmósfera Cotidiana</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Rincones de Calma y Reflexión</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">
+          El entorno donde preparo cada encuentro, leo y cultivo mi propia regulación nerviosa.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Photo 1: Desk with natural herbs & notes -->
+<div class="md:col-span-7 h-80 rounded-xl overflow-hidden shadow-md bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="Serene minimalist wooden therapist worktable with a soft ceramic cup of infusion tea, psychological literature, gentle ambient morning window illumination, terracotta wall tones, warm sanctuary aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV9Rge1GbTQF-KDtYj0yuF3e8SoHZslEhE0PDAToe82Epl0rGjKlVgg0kO_ZM4MVuhFHCwGAYgZKOz7gnC61t9VNBGdDlBKfEwFwrAqBXMQnBGD_MKHOIenspSp8TnQW5ihxUZUN_pW-zXAcq4W7w6t6dHCQnxvs41CBglGUe4JA8gmNjg9ViT8CGdHiJfbmhvdluv2MFU_yDlRDGNQG70o4J7IJrxHhYLaCeols4">
+</div>
+<!-- Photo 2: Library & plants -->
+<div class="md:col-span-5 h-80 rounded-xl overflow-hidden shadow-md bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="Cozy bookshelf filled with books on neurodiversity, somatic healing, and migration sociology, interspersed with soft green indoor pothos plants and unglazed clay sculptures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqcriHIegW6xTnaaXUKIm5AlNMHMhKiSqm4hl9PBA8uT3XPnCcVT6ITo5Vye__IQm9Vwwu7SiHkkg4Aq_hEDQL5hjUVCWgH-RcDZLy2YcojpENnuX_27IKNk6hN9NKqEPShqvfvIx2XCJTnx_UNSfETbgwqbYJEzzSzkSYZkC8EPJle64aZGABZ0mIaIYCl2l9Q-Lh0OQdWAEkevWlbHh9u9ETzINwPh8AfsmcVs4">
+</div>
+<!-- Photo 3: Calming sensory object details -->
+<div class="md:col-span-4 h-64 rounded-xl overflow-hidden shadow-md bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="Tactile textured sand timer, smooth ocean river stones used for sensory grounding, resting on a soft beige woven wool blanket in natural light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ9eEAJX-GtvFD0FgjztNCJnVfiiD5UDRnhTl1FY8sCbD2fBmexihjm_x6YSIS5mtij4wTxcq3QdmwR4fSFJVzBiwlSyeoDuF_O1WyKUZvPQm3g10XkNzlqn4WlydW8ulB-5QPVFHzTh_KXfOY_I64l32tmuJz9o-eDyjOKZ0Kg2GkP0WBHUvodEr9iP59aqqoVyRboYEgF9ZsSv9E1x1mdtSt2Y6oNHZd2lR08XE">
+</div>
+<!-- Photo 4: Therapy setup screen & botanical elements -->
+<div class="md:col-span-8 h-64 rounded-xl overflow-hidden shadow-md bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="Spacious therapeutic consultation corner with an ergonomic linen armchair, warm amber floor lamp, acoustic wooden wall panels, and warm organic modern design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJx4GvC6DCBKhRNgy-Yj5k5wGQ-esIA6RpXakC1emm0e2AHgdNe_V0yUJYXO6uJmUmQQsbguurDSnSQbo8tAxxVV76JHb45nqiiRyQ87G_BsdrW2yYvgq9dTgljj6MGfx0Rah5hK_COFa14FcQgwhXKRptY4v9CIZFeavn3UsYu0CtMHPWMW8H2HqZHI00lM2yBpeZew6WlHM65yalzUs2DSyuHzm44IT64_I047o">
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Compassionate FAQ / Sensory note -->
+<section class="w-full max-w-4xl mx-auto px-6 lg:px-12 py-space-xl">
+<div class="p-space-lg lg:p-space-xl rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined text-[28px]">notifications_paused</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">¿Cómo son nuestras sesiones si tienes fatiga o ansiedad social?</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Sé lo abrumador que puede ser iniciar un proceso psicoterapéutico. Si te cuesta sostener el contacto visual, si prefieres tener a mano una manta con peso, o si necesitas enviar un audio previo resumiendo lo que quieres tratar para no sentir bloqueo al inicio de la llamada, todo eso es válido. El encuadre terapéutico se amolda a ti, nunca al revés.
+      </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+          Duración: 50 minutos
+        </span>
+<span class="px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+          Plataforma cifrada de alta seguridad
+        </span>
+<span class="px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+          Registro de notas compartidas
+        </span>
+</div>
+</div>
+</section>
+<!-- Call to Action Banner -->
+<section class="w-full max-w-6xl mx-auto px-6 lg:px-12 pb-space-xl">
+<div class="relative rounded-xl overflow-hidden bg-primary text-on-primary p-space-lg lg:p-space-xl shadow-xl flex flex-col md:flex-row items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-xl text-left z-10">
+<span class="font-label-sm text-label-sm text-primary-fixed tracking-widest uppercase font-semibold">Primer Paso Sin Compromiso</span>
+<h2 class="font-headline-lg text-headline-lg text-on-primary">Demos un primer paso tranquilo y a tu compás</h2>
+<p class="font-body-md text-body-md text-primary-fixed leading-relaxed">
+          Ofrezco una sesión de valoración inicial de 20 minutos (gratuita o de encuadre suave) para escucharnos, resolver inquietudes y comprobar si mi enfoque encaja con lo que estás necesitando.
+        </p>
+</div>
+<div class="z-10 flex flex-col sm:flex-row items-center gap-space-sm w-full md:w-auto">
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-space-lg py-3.5 rounded-full bg-surface-container-lowest text-primary font-label-lg text-label-lg shadow-md hover:bg-surface-container-low transition-all" onclick="openBookingModal()" fdprocessedid="oixjt">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+<span>Reservar sesión exploratoria</span>
+</button>
+</div>
+<!-- Background subtle decorative shapes -->
+<div class="absolute -right-16 -bottom-16 w-80 h-80 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+</div>
+</section>
+<!-- Booking Modal / Dialog -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden flex items-center justify-center p-4" id="bookingModal">
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-2xl relative max-h-[921px] overflow-y-auto">
+<!-- Close Button -->
+<button class="absolute top-5 right-5 w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors" onclick="closeBookingModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<div class="flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-2 text-primary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Agenda tu Espacio</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sesión Exploratoria Inicial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Completa tus datos y selecciona tu disponibilidad aproximada. Te responderé en menos de 24 horas laborables.
+        </p>
+<form class="flex flex-col gap-space-sm mt-2" onsubmit="handleBookingSubmit(event)">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="userName">Tu nombre (o cómo te gusta que te llamen)</label>
+<input class="w-full px-space-md py-2.5 rounded-full bg-surface-container text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 font-body-sm text-body-sm" id="userName" placeholder="Ej. Valentina o Alex" required="" type="text">
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="userEmail">Correo electrónico de contacto</label>
+<input class="w-full px-space-md py-2.5 rounded-full bg-surface-container text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 font-body-sm text-body-sm" id="userEmail" placeholder="tu-correo@ejemplo.com" required="" type="email">
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="userTimezone">País o huso horario actual</label>
+<input class="w-full px-space-md py-2.5 rounded-full bg-surface-container text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 font-body-sm text-body-sm" id="userTimezone" placeholder="Ej. España (CET), México (CST), Argentina..." type="text">
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="prefSubject">¿Cuál es tu principal motivo o necesidad?</label>
+<select class="w-full px-space-md py-2.5 rounded-full bg-surface-container text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 font-body-sm text-body-sm" id="prefSubject">
+<option value="neurodivergencia">Exploración / Apoyo en Neurodivergencia</option>
+<option value="migracion">Duelo migratorio y adaptación cultural</option>
+<option value="ansiedad-trauma">Ansiedad, sobrecarga y regulación somática</option>
+<option value="otro">Otro acompañamiento integrativo</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface" for="sensoryNote">Acomodaciones sensoriales o de comunicación (opcional)</label>
+<textarea class="w-full px-space-md py-2 rounded-lg bg-surface-container text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 font-body-sm text-body-sm resize-none" id="sensoryNote" placeholder="Ej. Prefiero no usar cámara al inicio, necesito hablar pausado..." rows="2"></textarea>
+</div>
+<div class="hidden p-space-sm rounded-lg bg-secondary-container text-on-secondary-container font-body-sm text-body-sm text-center" id="bookingFeedback">
+            ¡Mensaje recibido con calidez! Me pondré en contacto contigo pronto.
+          </div>
+<div class="pt-2 flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" onclick="closeBookingModal()" type="button">
+              Cancelar
+            </button>
+<button class="inline-flex items-center gap-2 px-space-lg py-2.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow hover:bg-primary-container transition-all" type="submit">
+<span>Solicitar Cita</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<script>
+    function openBookingModal() {
+      const modal = document.getElementById('bookingModal');
+      if (modal) {
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById('bookingModal');
+      if (modal) {
+        modal.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      const feedback = document.getElementById('bookingFeedback');
+      if (feedback) {
+        feedback.classList.remove('hidden');
+        setTimeout(() => {
+          closeBookingModal();
+          feedback.classList.add('hidden');
+          event.target.reset();
+        }, 2200);
+      }
+    }
+
+    // Modal background click close
+    const bookingModalEl = document.getElementById('bookingModal');
+    if (bookingModalEl) {
+      bookingModalEl.addEventListener('click', function(e) {
+        if (e.target === bookingModalEl) {
+          closeBookingModal();
+        }
+      });
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low py-space-xl"><div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-space-lg"><div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-start"><div class="md:col-span-5 flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container"><span class="material-symbols-outlined text-[16px]">spa</span></div><span class="font-headline-sm text-headline-sm text-on-surface">Abby Liz</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Un refugio seguro, empático e integrativo para mujeres, personas migrantes y neurodivergentes que buscan sanar a su propio ritmo.</p><div class="inline-flex items-center gap-2 px-space-sm py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm w-fit"><span class="material-symbols-outlined text-[15px]">language</span><span>Atención online internacional en español</span></div></div><div class="md:col-span-3 flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg text-on-surface mb-1">Contacto &amp; Apoyo</h4><p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-primary">mail</span>afavorplus@gmail.com</p><div><br></div><p></p><p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>Lunes a Viernes (Horario Flexible)</p><p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-primary">devices</span>Modalidad 100% online y confidencial</p></div><div class="md:col-span-4 flex flex-col gap-space-xs"><h4 class="font-label-lg text-label-lg text-on-surface mb-1">Espacio Seguro</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Acompañamiento terapéutico con perspectiva de género, adaptaciones sensoriales y enfoque afirmativo en neurodivergencia.</p></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-surface-variant"><p>© 2024 Abby Liz - Psicología Integrativa. Todos los derechos reservados.</p><div class="flex items-center gap-space-md"><a class="hover:text-primary transition-colors" data-path="aviso-legal" href="#">Aviso Legal</a><a class="hover:text-primary transition-colors" data-path="politica-de-privacidad" href="#">Política de Privacidad</a><a class="hover:text-primary transition-colors" data-path="cookies" href="#">Cookies</a></div></div></div></footer>
+
+<span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span>
+
+
+
+<span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span><span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>
